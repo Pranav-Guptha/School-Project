@@ -1,0 +1,9 @@
+.controlled-editor {
+    flex-grow: 1;
+    border-radius: 0 0 8px 8px;
+    overflow: hidden;
+}
+
+.CodeMirror {
+    height: 100% !important;
+}
